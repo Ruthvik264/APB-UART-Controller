@@ -1,0 +1,799 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+--------------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version      : Vivado v.2024.2 (win64) Build 5239630 Fri Nov 08 22:35:27 MST 2024
+| Date              : Thu Dec  3 11:45:41 2026
+| Host              : OPTIMUS_45 running 64-bit major release  (build 9200)
+| Command           : report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -file reports/timing_summary.txt
+| Design            : uart_apb_top
+| Device            : xck26-sfvc784
+| Speed File        : -2LVI  PRODUCTION 1.30 05-15-2022
+| Design State      : Routed
+| Temperature Grade : I
+--------------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Summary Report
+
+------------------------------------------------------------------------------------------------
+| Timer Settings
+| --------------
+------------------------------------------------------------------------------------------------
+
+  Enable Multi Corner Analysis               :  Yes
+  Enable Pessimism Removal                   :  Yes
+  Pessimism Removal Resolution               :  Nearest Common Node
+  Enable Input Delay Default Clock           :  No
+  Enable Preset / Clear Arcs                 :  No
+  Disable Flight Delays                      :  No
+  Ignore I/O Paths                           :  No
+  Timing Early Launch at Borrowing Latches   :  No
+  Borrow Time for Max Delay Exceptions       :  Yes
+  Merge Timing Exceptions                    :  Yes
+  Inter-SLR Compensation                     :  Conservative
+
+  Corner  Analyze    Analyze    
+  Name    Max Paths  Min Paths  
+  ------  ---------  ---------  
+  Slow    Yes        Yes        
+  Fast    Yes        Yes        
+
+
+------------------------------------------------------------------------------------------------
+| Report Methodology
+| ------------------
+------------------------------------------------------------------------------------------------
+
+Rule       Severity  Description                    Violations  
+---------  --------  -----------------------------  ----------  
+TIMING-18  Warning   Missing input or output delay  80          
+
+Note: This report is based on the most recent report_methodology run and may not be up-to-date. Run report_methodology on the current design for the latest report.
+
+
+
+check_timing report
+
+Table of Contents
+-----------------
+1. checking no_clock (0)
+2. checking constant_clock (0)
+3. checking pulse_width_clock (0)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (45)
+6. checking no_output_delay (35)
+7. checking multiple_clock (0)
+8. checking generated_clocks (0)
+9. checking loops (0)
+10. checking partial_input_delay (0)
+11. checking partial_output_delay (0)
+12. checking latch_loops (0)
+
+1. checking no_clock (0)
+------------------------
+ There are 0 register/latch pins with no clock.
+
+
+2. checking constant_clock (0)
+------------------------------
+ There are 0 register/latch pins with constant_clock.
+
+
+3. checking pulse_width_clock (0)
+---------------------------------
+ There are 0 register/latch pins which need pulse_width check
+
+
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
+
+ There are 0 pins that are not constrained for maximum delay due to constant clock.
+
+
+5. checking no_input_delay (45)
+-------------------------------
+ There are 45 input ports with no input delay specified. (HIGH)
+
+PADDR[0]
+PADDR[1]
+PADDR[2]
+PADDR[3]
+PADDR[4]
+PADDR[5]
+PADDR[6]
+PADDR[7]
+PENABLE
+PRESETn
+PSEL
+PWDATA[0]
+PWDATA[10]
+PWDATA[11]
+PWDATA[12]
+PWDATA[13]
+PWDATA[14]
+PWDATA[15]
+PWDATA[16]
+PWDATA[17]
+PWDATA[18]
+PWDATA[19]
+PWDATA[1]
+PWDATA[20]
+PWDATA[21]
+PWDATA[22]
+PWDATA[23]
+PWDATA[24]
+PWDATA[25]
+PWDATA[26]
+PWDATA[27]
+PWDATA[28]
+PWDATA[29]
+PWDATA[2]
+PWDATA[30]
+PWDATA[31]
+PWDATA[3]
+PWDATA[4]
+PWDATA[5]
+PWDATA[6]
+PWDATA[7]
+PWDATA[8]
+PWDATA[9]
+PWRITE
+uart_rx
+
+ There are 0 input ports with no input delay but user has a false path constraint.
+
+
+6. checking no_output_delay (35)
+--------------------------------
+ There are 35 ports with no output delay specified. (HIGH)
+
+PRDATA[0]
+PRDATA[10]
+PRDATA[11]
+PRDATA[12]
+PRDATA[13]
+PRDATA[14]
+PRDATA[15]
+PRDATA[16]
+PRDATA[17]
+PRDATA[18]
+PRDATA[19]
+PRDATA[1]
+PRDATA[20]
+PRDATA[21]
+PRDATA[22]
+PRDATA[23]
+PRDATA[24]
+PRDATA[25]
+PRDATA[26]
+PRDATA[27]
+PRDATA[28]
+PRDATA[29]
+PRDATA[2]
+PRDATA[30]
+PRDATA[31]
+PRDATA[3]
+PRDATA[4]
+PRDATA[5]
+PRDATA[6]
+PRDATA[7]
+PRDATA[8]
+PRDATA[9]
+PREADY
+PSLVERR
+uart_tx
+
+ There are 0 ports with no output delay but user has a false path constraint
+
+ There are 0 ports with no output delay but with a timing clock defined on it or propagating through it
+
+
+7. checking multiple_clock (0)
+------------------------------
+ There are 0 register/latch pins with multiple clocks.
+
+
+8. checking generated_clocks (0)
+--------------------------------
+ There are 0 generated clocks that are not connected to a clock source.
+
+
+9. checking loops (0)
+---------------------
+ There are 0 combinational loops in the design.
+
+
+10. checking partial_input_delay (0)
+------------------------------------
+ There are 0 input ports with partial input delay specified.
+
+
+11. checking partial_output_delay (0)
+-------------------------------------
+ There are 0 ports with partial output delay specified.
+
+
+12. checking latch_loops (0)
+----------------------------
+ There are 0 combinational latch loops in the design through latch input
+
+
+
+------------------------------------------------------------------------------------------------
+| Design Timing Summary
+| ---------------------
+------------------------------------------------------------------------------------------------
+
+    WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+    -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+      7.170        0.000                      0                  430        0.024        0.000                      0                  430        4.238        0.000                       0                   204  
+
+
+All user specified timing constraints are met.
+
+
+------------------------------------------------------------------------------------------------
+| Clock Summary
+| -------------
+------------------------------------------------------------------------------------------------
+
+Clock  Waveform(ns)       Period(ns)      Frequency(MHz)
+-----  ------------       ----------      --------------
+PCLK   {0.000 5.000}      10.000          100.000         
+
+
+------------------------------------------------------------------------------------------------
+| Intra Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+Clock             WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
+-----             -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
+PCLK                7.170        0.000                      0                  430        0.024        0.000                      0                  430        4.238        0.000                       0                   204  
+
+
+------------------------------------------------------------------------------------------------
+| Inter Clock Table
+| -----------------
+------------------------------------------------------------------------------------------------
+
+From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| Other Path Groups Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock          WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints  
+----------    ----------    --------          -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------  
+
+
+------------------------------------------------------------------------------------------------
+| User Ignored Path Table
+| -----------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+
+
+------------------------------------------------------------------------------------------------
+| Unconstrained Path Table
+| ------------------------
+------------------------------------------------------------------------------------------------
+
+Path Group    From Clock    To Clock    
+----------    ----------    --------    
+(none)                                    
+(none)        PCLK                        
+(none)                      PCLK          
+
+
+------------------------------------------------------------------------------------------------
+| Timing Details
+| --------------
+------------------------------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------------------------------
+From Clock:  PCLK
+  To Clock:  PCLK
+
+Setup :            0  Failing Endpoints,  Worst Slack        7.170ns,  Total Violation        0.000ns
+Hold  :            0  Failing Endpoints,  Worst Slack        0.024ns,  Total Violation        0.000ns
+PW    :            0  Failing Endpoints,  Worst Slack        4.238ns,  Total Violation        0.000ns
+---------------------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             7.170ns  (required time - arrival time)
+  Source:                 u_rx_fifo/rptr_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by PCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_apb_slave/ctrl_reg_reg[26]/CE
+                            (rising edge-triggered cell FDCE clocked by PCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             PCLK
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            10.000ns  (PCLK rise@10.000ns - PCLK rise@0.000ns)
+  Data Path Delay:        2.674ns  (logic 0.773ns (28.909%)  route 1.901ns (71.091%))
+  Logic Levels:           4  (LUT4=2 LUT6=2)
+  Clock Path Skew:        -0.042ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.558ns = ( 11.558 - 10.000 ) 
+    Source Clock Delay      (SCD):    2.022ns
+    Clock Pessimism Removal (CPR):    0.422ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      0.979ns (routing 0.001ns, distribution 0.978ns)
+  Clock Net Delay (Destination): 0.871ns (routing 0.001ns, distribution 0.870ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock PCLK rise edge)       0.000     0.000 r  
+    L3                                                0.000     0.000 r  PCLK (IN)
+                         net (fo=0)                   0.000     0.000    PCLK_IBUF_inst/I
+    L3                   INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.522     0.522 r  PCLK_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.522    PCLK_IBUF_inst/OUT
+    L3                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.522 r  PCLK_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.477     0.999    PCLK_IBUF
+    BUFGCE_X0Y55         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.044     1.043 r  PCLK_IBUF_BUFG_inst/O
+    X1Y2 (CLOCK_ROOT)    net (fo=203, routed)         0.979     2.022    u_rx_fifo/PCLK_IBUF_BUFG
+    SLICE_X23Y139        FDRE                                         r  u_rx_fifo/rptr_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X23Y139        FDRE (Prop_HFF2_SLICEL_C_Q)
+                                                      0.115     2.137 r  u_rx_fifo/rptr_reg[2]/Q
+                         net (fo=18, routed)          0.376     2.513    u_rx_fifo/rptr_reg[2]
+    SLICE_X24Y140        LUT6 (Prop_H6LUT_SLICEM_I5_O)
+                                                      0.138     2.651 r  u_rx_fifo/wptr[4]_i_3/O
+                         net (fo=4, routed)           0.195     2.846    u_rx_fifo/wptr[4]_i_3_n_0
+    SLICE_X23Y143        LUT6 (Prop_H6LUT_SLICEL_I5_O)
+                                                      0.227     3.073 f  u_rx_fifo/PREADY_OBUF_inst_i_2/O
+                         net (fo=4, routed)           0.207     3.280    u_rx_fifo/rx_fifo_rd_en
+    SLICE_X23Y145        LUT4 (Prop_B6LUT_SLICEL_I0_O)
+                                                      0.138     3.418 r  u_rx_fifo/PSLVERR_OBUF_inst_i_4/O
+                         net (fo=5, routed)           0.241     3.659    u_rx_fifo/wait_count_reg[1]
+    SLICE_X25Y144        LUT4 (Prop_G5LUT_SLICEM_I3_O)
+                                                      0.155     3.814 r  u_rx_fifo/ctrl_reg[31]_i_1/O
+                         net (fo=32, routed)          0.882     4.696    u_apb_slave/E[0]
+    SLICE_X23Y140        FDCE                                         r  u_apb_slave/ctrl_reg_reg[26]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock PCLK rise edge)      10.000    10.000 r  
+    L3                                                0.000    10.000 r  PCLK (IN)
+                         net (fo=0)                   0.000    10.000    PCLK_IBUF_inst/I
+    L3                   INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.272    10.272 r  PCLK_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000    10.272    PCLK_IBUF_inst/OUT
+    L3                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000    10.272 r  PCLK_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.376    10.648    PCLK_IBUF
+    BUFGCE_X0Y55         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.039    10.687 r  PCLK_IBUF_BUFG_inst/O
+    X1Y2 (CLOCK_ROOT)    net (fo=203, routed)         0.871    11.558    u_apb_slave/PCLK_IBUF_BUFG
+    SLICE_X23Y140        FDCE                                         r  u_apb_slave/ctrl_reg_reg[26]/C
+                         clock pessimism              0.422    11.981    
+                         clock uncertainty           -0.035    11.945    
+    SLICE_X23Y140        FDCE (Setup_EFF2_SLICEL_C_CE)
+                                                     -0.079    11.866    u_apb_slave/ctrl_reg_reg[26]
+  -------------------------------------------------------------------
+                         required time                         11.866    
+                         arrival time                          -4.696    
+  -------------------------------------------------------------------
+                         slack                                  7.170    
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack (MET) :             0.024ns  (arrival time - required time)
+  Source:                 u_uart_rx/rx_data_reg[1]/C
+                            (rising edge-triggered cell FDCE clocked by PCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            u_rx_fifo/mem_reg_0_15_0_7/RAMA_D1/I
+                            (rising edge-triggered cell RAMD32 clocked by PCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             PCLK
+  Path Type:              Hold (Min at Slow Process Corner)
+  Requirement:            0.000ns  (PCLK rise@0.000ns - PCLK rise@0.000ns)
+  Data Path Delay:        0.229ns  (logic 0.115ns (50.218%)  route 0.114ns (49.782%))
+  Logic Levels:           0  
+  Clock Path Skew:        0.126ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    2.072ns
+    Source Clock Delay      (SCD):    1.580ns
+    Clock Pessimism Removal (CPR):    0.367ns
+  Clock Net Delay (Source):      0.892ns (routing 0.001ns, distribution 0.891ns)
+  Clock Net Delay (Destination): 1.029ns (routing 0.001ns, distribution 1.028ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock PCLK rise edge)       0.000     0.000 r  
+    L3                                                0.000     0.000 r  PCLK (IN)
+                         net (fo=0)                   0.000     0.000    PCLK_IBUF_inst/I
+    L3                   INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.272     0.272 r  PCLK_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.272    PCLK_IBUF_inst/OUT
+    L3                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.272 r  PCLK_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.376     0.648    PCLK_IBUF
+    BUFGCE_X0Y55         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.039     0.687 r  PCLK_IBUF_BUFG_inst/O
+    X1Y2 (CLOCK_ROOT)    net (fo=203, routed)         0.892     1.580    u_uart_rx/PCLK_IBUF_BUFG
+    SLICE_X25Y140        FDCE                                         r  u_uart_rx/rx_data_reg[1]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X25Y140        FDCE (Prop_DFF2_SLICEM_C_Q)
+                                                      0.115     1.695 r  u_uart_rx/rx_data_reg[1]/Q
+                         net (fo=1, routed)           0.114     1.809    u_rx_fifo/mem_reg_0_15_0_7/DIA1
+    SLICE_X24Y141        RAMD32                                       r  u_rx_fifo/mem_reg_0_15_0_7/RAMA_D1/I
+  -------------------------------------------------------------------    -------------------
+
+                         (clock PCLK rise edge)       0.000     0.000 r  
+    L3                                                0.000     0.000 r  PCLK (IN)
+                         net (fo=0)                   0.000     0.000    PCLK_IBUF_inst/I
+    L3                   INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.522     0.522 r  PCLK_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.522    PCLK_IBUF_inst/OUT
+    L3                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.522 r  PCLK_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.477     0.999    PCLK_IBUF
+    BUFGCE_X0Y55         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.044     1.043 r  PCLK_IBUF_BUFG_inst/O
+    X1Y2 (CLOCK_ROOT)    net (fo=203, routed)         1.029     2.072    u_rx_fifo/mem_reg_0_15_0_7/WCLK
+    SLICE_X24Y141        RAMD32                                       r  u_rx_fifo/mem_reg_0_15_0_7/RAMA_D1/CLK
+                         clock pessimism             -0.367     1.705    
+    SLICE_X24Y141        RAMD32 (Hold_A6LUT_SLICEM_CLK_I)
+                                                      0.079     1.784    u_rx_fifo/mem_reg_0_15_0_7/RAMA_D1
+  -------------------------------------------------------------------
+                         required time                         -1.784    
+                         arrival time                           1.809    
+  -------------------------------------------------------------------
+                         slack                                  0.024    
+
+
+
+
+
+Pulse Width Checks
+--------------------------------------------------------------------------------------
+Clock Name:         PCLK
+Waveform(ns):       { 0.000 5.000 }
+Period(ns):         10.000
+Sources:            { PCLK }
+
+Check Type        Corner  Lib Pin     Reference Pin  Required(ns)  Actual(ns)  Slack(ns)  Location       Pin
+Min Period        n/a     RAMD32/CLK  n/a            1.572         10.000      8.428      SLICE_X24Y141  u_rx_fifo/mem_reg_0_15_0_7/RAMA/CLK
+Low Pulse Width   Slow    RAMD32/CLK  n/a            0.762         5.000       4.238      SLICE_X24Y141  u_rx_fifo/mem_reg_0_15_0_7/RAMA/CLK
+High Pulse Width  Slow    RAMD32/CLK  n/a            0.762         5.000       4.238      SLICE_X24Y141  u_rx_fifo/mem_reg_0_15_0_7/RAMA/CLK
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  
+
+Max Delay            34 Endpoints
+Min Delay            34 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 PENABLE
+                            (input port)
+  Destination:            PRDATA[27]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        6.965ns  (logic 1.800ns (25.839%)  route 5.165ns (74.161%))
+  Logic Levels:           6  (IBUFCTRL=1 INBUF=1 LUT2=2 LUT6=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    T7                                                0.000     0.000 r  PENABLE (IN)
+                         net (fo=0)                   0.000     0.000    PENABLE_IBUF_inst/I
+    T7                   INBUF (Prop_INBUF_HPIOB_S_PAD_O)
+                                                      0.492     0.492 r  PENABLE_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.492    PENABLE_IBUF_inst/OUT
+    T7                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_S_I_O)
+                                                      0.000     0.492 r  PENABLE_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=9, routed)           1.970     2.462    u_apb_slave/PENABLE_IBUF
+    SLICE_X23Y145        LUT2 (Prop_D6LUT_SLICEL_I1_O)
+                                                      0.152     2.614 f  u_apb_slave/PRDATA_OBUF[31]_inst_i_3/O
+                         net (fo=3, routed)           0.061     2.675    u_apb_slave/PSEL
+    SLICE_X23Y145        LUT6 (Prop_G6LUT_SLICEL_I2_O)
+                                                      0.151     2.826 r  u_apb_slave/PRDATA_OBUF[31]_inst_i_2/O
+                         net (fo=32, routed)          0.477     3.303    u_apb_slave/PADDR[2]_1
+    SLICE_X23Y140        LUT2 (Prop_C6LUT_SLICEL_I0_O)
+                                                      0.081     3.384 r  u_apb_slave/PRDATA_OBUF[27]_inst_i_1/O
+                         net (fo=1, routed)           2.657     6.041    PRDATA_OBUF[27]
+    AH7                  OBUF (Prop_OUTBUF_HPIOB_S_I_O)
+                                                      0.924     6.965 r  PRDATA_OBUF[27]_inst/O
+                         net (fo=0)                   0.000     6.965    PRDATA[27]
+    AH7                                                               r  PRDATA[27] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 PSEL
+                            (input port)
+  Destination:            PREADY
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        1.524ns  (logic 0.525ns (34.419%)  route 0.999ns (65.581%))
+  Logic Levels:           4  (IBUFCTRL=1 INBUF=1 LUT4=1 OBUF=1)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    T8                                                0.000     0.000 f  PSEL (IN)
+                         net (fo=0)                   0.000     0.000    PSEL_IBUF_inst/I
+    T8                   INBUF (Prop_INBUF_HPIOB_S_PAD_O)
+                                                      0.127     0.127 f  PSEL_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.127    PSEL_IBUF_inst/OUT
+    T8                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_S_I_O)
+                                                      0.000     0.127 f  PSEL_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=9, routed)           0.436     0.564    u_apb_slave/PSEL_IBUF
+    SLICE_X23Y145        LUT4 (Prop_C5LUT_SLICEL_I1_O)
+                                                      0.037     0.601 r  u_apb_slave/PREADY_OBUF_inst_i_1/O
+                         net (fo=1, routed)           0.563     1.164    PREADY_OBUF
+    U9                   OBUF (Prop_OUTBUF_HPIOB_M_I_O)
+                                                      0.360     1.524 r  PREADY_OBUF_inst/O
+                         net (fo=0)                   0.000     1.524    PREADY
+    U9                                                                r  PREADY (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  PCLK
+  To Clock:  
+
+Max Delay            35 Endpoints
+Min Delay            35 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 u_rx_fifo/rptr_reg[2]/C
+                            (rising edge-triggered cell FDRE clocked by PCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            PRDATA[3]
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Max at Slow Process Corner
+  Data Path Delay:        4.897ns  (logic 1.650ns (33.700%)  route 3.247ns (66.300%))
+  Logic Levels:           5  (LUT4=1 LUT5=2 LUT6=1 OBUF=1)
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      0.979ns (routing 0.001ns, distribution 0.978ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock PCLK rise edge)       0.000     0.000 r  
+    L3                                                0.000     0.000 r  PCLK (IN)
+                         net (fo=0)                   0.000     0.000    PCLK_IBUF_inst/I
+    L3                   INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.522     0.522 r  PCLK_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.522    PCLK_IBUF_inst/OUT
+    L3                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.522 r  PCLK_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.477     0.999    PCLK_IBUF
+    BUFGCE_X0Y55         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.044     1.043 r  PCLK_IBUF_BUFG_inst/O
+    X1Y2 (CLOCK_ROOT)    net (fo=203, routed)         0.979     2.022    u_rx_fifo/PCLK_IBUF_BUFG
+    SLICE_X23Y139        FDRE                                         r  u_rx_fifo/rptr_reg[2]/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X23Y139        FDRE (Prop_HFF2_SLICEL_C_Q)
+                                                      0.115     2.137 r  u_rx_fifo/rptr_reg[2]/Q
+                         net (fo=18, routed)          0.376     2.513    u_rx_fifo/rptr_reg[2]
+    SLICE_X24Y140        LUT6 (Prop_H6LUT_SLICEM_I5_O)
+                                                      0.138     2.651 r  u_rx_fifo/wptr[4]_i_3/O
+                         net (fo=4, routed)           0.247     2.898    u_rx_fifo/wptr[4]_i_3_n_0
+    SLICE_X23Y142        LUT5 (Prop_H5LUT_SLICEL_I0_O)
+                                                      0.132     3.030 f  u_rx_fifo/PRDATA_OBUF[3]_inst_i_3/O
+                         net (fo=1, routed)           1.081     4.111    u_rx_fifo/PRDATA_OBUF[3]_inst_i_3_n_0
+    SLICE_X23Y142        LUT4 (Prop_A6LUT_SLICEL_I0_O)
+                                                      0.188     4.299 r  u_rx_fifo/PRDATA_OBUF[3]_inst_i_2/O
+                         net (fo=1, routed)           0.050     4.349    u_rx_fifo/PRDATA_OBUF[3]_inst_i_2_n_0
+    SLICE_X23Y142        LUT5 (Prop_B6LUT_SLICEL_I0_O)
+                                                      0.138     4.487 r  u_rx_fifo/PRDATA_OBUF[3]_inst_i_1/O
+                         net (fo=1, routed)           1.493     5.980    PRDATA_OBUF[3]
+    AF2                  OBUF (Prop_OUTBUF_HPIOB_S_I_O)
+                                                      0.939     6.919 r  PRDATA_OBUF[3]_inst/O
+                         net (fo=0)                   0.000     6.919    PRDATA[3]
+    AF2                                                               r  PRDATA[3] (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 u_uart_tx/tx_reg/C
+                            (rising edge-triggered cell FDPE clocked by PCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Destination:            uart_tx
+                            (output port)
+  Path Group:             (none)
+  Path Type:              Min at Fast Process Corner
+  Data Path Delay:        0.970ns  (logic 0.452ns (46.580%)  route 0.518ns (53.420%))
+  Logic Levels:           1  (OBUF=1)
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Source):      0.518ns (routing 0.001ns, distribution 0.517ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock PCLK rise edge)       0.000     0.000 r  
+    L3                                                0.000     0.000 r  PCLK (IN)
+                         net (fo=0)                   0.000     0.000    PCLK_IBUF_inst/I
+    L3                   INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.157     0.157 r  PCLK_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.157    PCLK_IBUF_inst/OUT
+    L3                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.157 r  PCLK_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.226     0.383    PCLK_IBUF
+    BUFGCE_X0Y55         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.023     0.406 r  PCLK_IBUF_BUFG_inst/O
+    X1Y2 (CLOCK_ROOT)    net (fo=203, routed)         0.518     0.924    u_uart_tx/PCLK_IBUF_BUFG
+    SLICE_X23Y147        FDPE                                         r  u_uart_tx/tx_reg/C
+  -------------------------------------------------------------------    -------------------
+    SLICE_X23Y147        FDPE (Prop_HFF_SLICEL_C_Q)
+                                                      0.084     1.008 r  u_uart_tx/tx_reg/Q
+                         net (fo=1, routed)           0.518     1.526    uart_tx_OBUF
+    W8                   OBUF (Prop_OUTBUF_HPIOB_M_I_O)
+                                                      0.368     1.893 r  uart_tx_OBUF_inst/O
+                         net (fo=0)                   0.000     1.893    uart_tx
+    W8                                                                r  uart_tx (OUT)
+  -------------------------------------------------------------------    -------------------
+
+
+
+
+
+--------------------------------------------------------------------------------------
+Path Group:  (none)
+From Clock:  
+  To Clock:  PCLK
+
+Max Delay           331 Endpoints
+Min Delay           331 Endpoints
+--------------------------------------------------------------------------------------
+
+
+Max Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 PADDR[2]
+                            (input port)
+  Destination:            u_apb_slave/ctrl_reg_reg[26]/CE
+                            (rising edge-triggered cell FDCE clocked by PCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Setup (Max at Slow Process Corner)
+  Data Path Delay:        4.440ns  (logic 1.077ns (24.247%)  route 3.364ns (75.753%))
+  Logic Levels:           6  (IBUFCTRL=1 INBUF=1 LUT4=2 LUT6=2)
+  Clock Path Skew:        1.558ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    1.558ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    0.000ns
+  Clock Uncertainty:      0.025ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.050ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+  Clock Net Delay (Destination): 0.871ns (routing 0.001ns, distribution 0.870ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    G8                                                0.000     0.000 f  PADDR[2] (IN)
+                         net (fo=0)                   0.000     0.000    PADDR_IBUF[2]_inst/I
+    G8                   INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.510     0.510 f  PADDR_IBUF[2]_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.510    PADDR_IBUF[2]_inst/OUT
+    G8                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.510 f  PADDR_IBUF[2]_inst/IBUFCTRL_INST/O
+                         net (fo=12, routed)          1.937     2.446    u_apb_slave/PADDR_IBUF[2]
+    SLICE_X23Y144        LUT6 (Prop_G6LUT_SLICEL_I1_O)
+                                                      0.137     2.583 f  u_apb_slave/PREADY_OBUF_inst_i_3/O
+                         net (fo=1, routed)           0.097     2.680    u_rx_fifo/rx_fetch_started_reg_0
+    SLICE_X23Y143        LUT6 (Prop_H6LUT_SLICEL_I1_O)
+                                                      0.137     2.817 f  u_rx_fifo/PREADY_OBUF_inst_i_2/O
+                         net (fo=4, routed)           0.207     3.024    u_rx_fifo/rx_fifo_rd_en
+    SLICE_X23Y145        LUT4 (Prop_B6LUT_SLICEL_I0_O)
+                                                      0.138     3.162 r  u_rx_fifo/PSLVERR_OBUF_inst_i_4/O
+                         net (fo=5, routed)           0.241     3.403    u_rx_fifo/wait_count_reg[1]
+    SLICE_X25Y144        LUT4 (Prop_G5LUT_SLICEM_I3_O)
+                                                      0.155     3.558 r  u_rx_fifo/ctrl_reg[31]_i_1/O
+                         net (fo=32, routed)          0.882     4.440    u_apb_slave/E[0]
+    SLICE_X23Y140        FDCE                                         r  u_apb_slave/ctrl_reg_reg[26]/CE
+  -------------------------------------------------------------------    -------------------
+
+                         (clock PCLK rise edge)       0.000     0.000 r  
+    L3                                                0.000     0.000 r  PCLK (IN)
+                         net (fo=0)                   0.000     0.000    PCLK_IBUF_inst/I
+    L3                   INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.272     0.272 r  PCLK_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.272    PCLK_IBUF_inst/OUT
+    L3                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.272 r  PCLK_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.376     0.648    PCLK_IBUF
+    BUFGCE_X0Y55         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.039     0.687 r  PCLK_IBUF_BUFG_inst/O
+    X1Y2 (CLOCK_ROOT)    net (fo=203, routed)         0.871     1.558    u_apb_slave/PCLK_IBUF_BUFG
+    SLICE_X23Y140        FDCE                                         r  u_apb_slave/ctrl_reg_reg[26]/C
+
+
+
+
+
+Min Delay Paths
+--------------------------------------------------------------------------------------
+Slack:                    inf
+  Source:                 PWDATA[28]
+                            (input port)
+  Destination:            u_apb_slave/ctrl_reg_reg[28]/D
+                            (rising edge-triggered cell FDCE clocked by PCLK  {rise@0.000ns fall@5.000ns period=10.000ns})
+  Path Group:             (none)
+  Path Type:              Hold (Min at Fast Process Corner)
+  Data Path Delay:        0.542ns  (logic 0.174ns (32.105%)  route 0.368ns (67.895%))
+  Logic Levels:           2  (IBUFCTRL=1 INBUF=1)
+  Clock Path Skew:        1.298ns (DCD - SCD - CPR)
+    Destination Clock Delay (DCD):    1.298ns
+    Source Clock Delay      (SCD):    0.000ns
+    Clock Pessimism Removal (CPR):    -0.000ns
+  Clock Net Delay (Destination): 0.568ns (routing 0.001ns, distribution 0.567ns)
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+    H1                                                0.000     0.000 r  PWDATA[28] (IN)
+                         net (fo=0)                   0.000     0.000    PWDATA_IBUF[28]_inst/I
+    H1                   INBUF (Prop_INBUF_HPIOB_S_PAD_O)
+                                                      0.174     0.174 r  PWDATA_IBUF[28]_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.174    PWDATA_IBUF[28]_inst/OUT
+    H1                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_S_I_O)
+                                                      0.000     0.174 r  PWDATA_IBUF[28]_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.368     0.542    u_apb_slave/ctrl_reg_reg[31]_0[28]
+    SLICE_X23Y140        FDCE                                         r  u_apb_slave/ctrl_reg_reg[28]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock PCLK rise edge)       0.000     0.000 r  
+    L3                                                0.000     0.000 r  PCLK (IN)
+                         net (fo=0)                   0.000     0.000    PCLK_IBUF_inst/I
+    L3                   INBUF (Prop_INBUF_HPIOB_M_PAD_O)
+                                                      0.342     0.342 r  PCLK_IBUF_inst/INBUF_INST/O
+                         net (fo=1, routed)           0.000     0.342    PCLK_IBUF_inst/OUT
+    L3                   IBUFCTRL (Prop_IBUFCTRL_HPIOB_M_I_O)
+                                                      0.000     0.342 r  PCLK_IBUF_inst/IBUFCTRL_INST/O
+                         net (fo=1, routed)           0.362     0.704    PCLK_IBUF
+    BUFGCE_X0Y55         BUFGCE (Prop_BUFCE_BUFGCE_I_O)
+                                                      0.026     0.730 r  PCLK_IBUF_BUFG_inst/O
+    X1Y2 (CLOCK_ROOT)    net (fo=203, routed)         0.568     1.298    u_apb_slave/PCLK_IBUF_BUFG
+    SLICE_X23Y140        FDCE                                         r  u_apb_slave/ctrl_reg_reg[28]/C
+
+
+
+
+
